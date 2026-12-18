@@ -1,0 +1,282 @@
+{
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": ""
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "این"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " تصوی"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "ری"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " از"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " نم"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "اد"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " پا"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "ور"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " است"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "—"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "د"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "ک"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "مه"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " روشن"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "/"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "خام"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "وش"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " که"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " روی"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " دستگاه"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "‌ها"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " برای"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " روشن"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " یا"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " خام"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "وش"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " کردن"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " استفاده"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": " می"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "‌شود"
+    }
+  },
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": "."
+    }
+  },
+
+  "data": {
+    "message": {
+      "type": "AI",
+      "content": ""
+    },
+    "finishReason": "STOP",
+    "financial": {
+      "inputTokens": 317,
+      "outputTokens": 424,
+      "callCount": 1,
+      "billableSeconds": 0.0,
+      "fixedCost": 0.0,
+      "usageCost": 1.8545e-4,
+      "totalCost": 1.8545e-4,
+      "fixedIncome": 0.0,
+      "usageIncome": 2.03995e-4,
+      "totalIncome": 2.03995e-4,
+      "costBreakdown": {
+        "input_tokens": 1.585e-5,
+        "output_tokens": 1.696e-4
+      },
+      "incomeBreakdown": {
+        "input_tokens": 1.7435e-5,
+        "output_tokens": 1.8656e-4
+      },
+      "cachedInputTokens": 0,
+      "audioInputTokens": 0,
+      "audioOutputTokens": 0,
+      "groundingSearchQueries": 0,
+      "webSearchCalls": 0,
+      "providerKeyName": null,
+      "isNotEmpty": true
+    }
+  },
+
+  "message": { "type": "AI", "content": "" },
+  "finishReason": "STOP",
+  "financial": {
+    "inputTokens": 137,
+    "outputTokens": 836,
+    "callCount": 1,
+    "billableSeconds": 0,
+    "fixedCost": 0,
+    "usageCost": 0.00034125,
+    "totalCost": 0.00034125,
+    "fixedIncome": 0,
+    "usageIncome": 0.000375375,
+    "totalIncome": 0.000375375,
+    "costBreakdown": { "input_tokens": 0.00000685, "output_tokens": 0.0003344 },
+    "incomeBreakdown": {
+      "input_tokens": 0.000007535000000000001,
+      "output_tokens": 0.00036784000000000003
+    },
+    "cachedInputTokens": 0,
+    "audioInputTokens": 0,
+    "audioOutputTokens": 0,
+    "groundingSearchQueries": 0,
+    "webSearchCalls": 0,
+    "providerKeyName": null,
+    "isNotEmpty": true
+  },
+  "message": { "type": "AI", "content": "" },
+  "finishReason": "STOP",
+  "financial": {
+    "inputTokens": 97,
+    "outputTokens": 1373,
+    "callCount": 1,
+    "billableSeconds": 0,
+    "fixedCost": 0,
+    "usageCost": 0.00055405,
+    "totalCost": 0.00055405,
+    "fixedIncome": 0,
+    "usageIncome": 0.000609455,
+    "totalIncome": 0.000609455,
+    "costBreakdown": { "input_tokens": 0.00000485, "output_tokens": 0.0005492 },
+    "incomeBreakdown": {
+      "input_tokens": 0.000005335000000000001,
+      "output_tokens": 0.00060412
+    },
+    "cachedInputTokens": 0,
+    "audioInputTokens": 0,
+    "audioOutputTokens": 0,
+    "groundingSearchQueries": 0,
+    "webSearchCalls": 0,
+    "providerKeyName": null,
+    "isNotEmpty": true
+  }
+}
